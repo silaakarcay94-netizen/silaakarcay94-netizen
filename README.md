@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**silaakarcay94-netizen/silaakarcay94-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Dr. Sıla Tunç
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Child & Adolescent Psychiatrist | Researcher**
+
+Developmental Neuroscience · Transdiagnostic Psychiatry · Open Science
+
+</div>
+
+---
+
+## About Me
+
+I am a child and adolescent psychiatrist interested in
+developmental psychopathology, reward processing, motivation
+and transdiagnostic mechanisms of psychiatric disorders.
+
+## Research Interests
+
+- Anhedonia and reward processing
+- Social motivation and adolescent development
+- Developmental neuroscience
+- Research Domain Criteria (RDoC)
+- Psychometrics and clinical research methodology
+
+## Research & Knowledge Hub
+
+| Research Areas | Academic Resources |
+| :--- | :--- |
+| Anhedonia & Motivation | Research Methodology |
+| Developmental Neuroscience | Scientific AI & Research Tools |
+| Social Development | Journal Club |
+| Transdiagnostic Psychiatry | Clinical Resources |
+
+## Academic Collaboration
+
+Open to national and international research collaborations
+in child and adolescent psychiatry.
+
