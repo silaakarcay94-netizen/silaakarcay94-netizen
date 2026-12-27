@@ -2,6 +2,15 @@
   <img src="banner.png" alt="Dr. Sıla Tunç" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://orcid.org/0000-0003-2341-2385">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID">
+  </a>
+  <a href="https://www.researchgate.net/profile/Sila-Tunc-2">
+    <img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate">
+  </a>
+</p>
+
 ## About Me
 
 I am a child and adolescent psychiatrist interested in
