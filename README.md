@@ -1,12 +1,6 @@
 
 <div align="center">
-
-# Dr. Sıla Tunç
-
-**Child & Adolescent Psychiatrist | Researcher**
-
-Developmental Neuroscience · Transdiagnostic Psychiatry · Open Science
-
+![Dr. Sıla Tunç - Academic Profile](banner.png)
 </div>
 
 ---
