@@ -1,9 +1,6 @@
-
-<div align="center">
-![Dr. Sıla Tunç - Academic Profile](banner.png)
-</div>
-
----
+<p align="center">
+  <img src="banner.png" alt="Dr. Sıla Tunç" width="100%">
+</p>
 
 ## About Me
 
